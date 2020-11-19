@@ -1,0 +1,3 @@
+Flow by LabGrid uses [CASBIN](https://casbin.org) to authorize user actions. CASBIN policies are currently stored in a table called `casbin_rule`. A proper administrator's interface is planned for the future, but in the meantime, we recommend managing user/group permissions by directly modifying the database `casbin_rule` table.
+
+The casbin model definition is located in [server/casbinmodel.conf](https://github.com/lab-grid/flow/blob/main/server/casbinmodel.conf).
